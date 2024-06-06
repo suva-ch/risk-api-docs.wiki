@@ -18,7 +18,7 @@ This document describes the interfaces offered by Suva to an ERP system for main
 
 The following diagram in [Martin notation](https://en.wikipedia.org/wiki/Martin_notation) shows the business objects. For simplification, the time dimension was omitted in the representation
 
-
+![model](https://github.com/suva-ch/risk-api-docs/assets/162690293/738f98d2-e3a7-4af2-bda8-dc9f0a99add9)
 
 ## Object Definitions
 
