@@ -1,5 +1,7 @@
 ## Warning: This document is machine translated and preliminary
 
+[OpenAPI contract](https://github.com/suva-ch/risk-api/blob/main/tarifierung-api.yaml)
+
 ## Scope
 
 This document describes the interfaces offered by Suva to an ERP system for maintaining customer-specific occupation codes
