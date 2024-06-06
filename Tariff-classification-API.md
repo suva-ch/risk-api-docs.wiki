@@ -18,7 +18,7 @@ This document describes the interfaces offered by Suva to an ERP system for main
 
 The following diagram in [Martin notation](https://en.wikipedia.org/wiki/Martin_notation) shows the business objects. For simplification, the time dimension was omitted in the representation
 
-![model](d5ba7f98-c1ad-4b21-a35c-50307688df3c)
+
 
 ## Object Definitions
 
