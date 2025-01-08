@@ -1,6 +1,8 @@
 ## Warning: This document is machine translated and preliminary
 
-[OpenAPI contract](https://github.com/suva-ch/risk-api/blob/main/tarifierung-api.yaml)
+[OpenAPI contract](https://github.com/suva-ch/risk-api/blob/main/berufscode-api.yaml)
+
+[Swagger UI](https://suva-ch.github.io/risk-api-docs/ui/berufscode-api.html)
 
 ## Scope
 
