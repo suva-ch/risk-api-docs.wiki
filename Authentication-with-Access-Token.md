@@ -1,0 +1,63 @@
+# Token Endpoint-URLs
+
+Production https://api.suva.ch/kundenportal/token
+
+Staging https://apitest.suva.ch/kundenportal/token
+
+# Classical Access Token Retrieval
+
+To obtain an access token using client credentials, send a HTTP `POST` request to the token endpoint:
+
+## Request
+```http
+POST {TokenURL} HTTP/1.1
+Content-Type: application/x-www-form-urlencoded
+
+grant_type=client_credentials&client_id={ClientID}&client_secret={ClientSecret}
+```
+
+## Response
+```json
+{
+    "access_token": "<token_value>",
+    "token_type": "Bearer",
+    "expires_in": 3600
+}
+```
+
+# JWT-Based Access Token Retrieval
+
+In a JWT-based authentication flow, a signed JWT assertion is used instead of a client secret:
+
+## Request
+```http
+POST {TokenURL} HTTP/1.1
+Content-Type: application/x-www-form-urlencoded
+
+grant_type=client_credentials&client_assertion_type=urn:ietf:params:oauth:client-assertion-type:jwt-bearer&client_assertion={EncodedJWT}
+```
+
+## Response
+```json
+{
+    "access_token": "<token_value>",
+    "token_type": "Bearer",
+    "expires_in": 3600
+}
+```
+
+# Comparison: JWT Token vs. Classical Access Token
+
+| Feature                 | Classical Access Token | JWT-Based Access Token |
+|-------------------------|-----------------------|------------------------|
+| Security               | Relies on client secret | Uses signed JWT for stronger security |
+| Expiration             | Typically short-lived  | Can be self-expiring (embedded expiration time) |
+| Request Overhead       | Simple key-value pair | Requires JWT signing and encoding |
+| Token Verification     | Server verifies each request | Can be verified without server request (if public key is available) |
+| Use Case               | Standard OAuth 2.0 flows | Enhanced security scenarios and microservices |
+
+JWT-based access tokens provide enhanced security by embedding claims and expiration details within the token itself, reducing the need for repeated verification requests to the authorization server.
+
+# Sample Code
+
+see https://github.com/suva-ch/risk-api-demo-python/blob/main/demoWithStubs.py
