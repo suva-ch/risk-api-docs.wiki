@@ -1,3 +1,7 @@
+# Client Secrets
+
+The client_secret required for API access is specific to the Suva customer and must be created individually on mySuva.
+
 # Token Endpoint-URLs
 
 Production https://api.suva.ch/kundenportal/token
