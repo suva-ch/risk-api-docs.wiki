@@ -17,7 +17,7 @@ To obtain an access token using client credentials, send a HTTP `POST` request t
 POST {TokenURL} HTTP/1.1
 Content-Type: application/x-www-form-urlencoded
 
-grant_type=client_credentials&client_id={ClientID}&client_secret={ClientSecret}
+grant_type=client_credentials&scope=openid&client_id={ClientID}&client_secret={ClientSecret}
 ```
 
 ## Response
@@ -38,7 +38,7 @@ In a JWT-based authentication flow, a signed JWT assertion is used instead of a 
 POST {TokenURL} HTTP/1.1
 Content-Type: application/x-www-form-urlencoded
 
-grant_type=client_credentials&client_assertion_type=urn:ietf:params:oauth:client-assertion-type:jwt-bearer&client_assertion={EncodedJWT}
+grant_type=client_credentials&scope=openid&client_assertion_type=urn:ietf:params:oauth:client-assertion-type:jwt-bearer&client_assertion={EncodedJWT}
 ```
 
 ## Response
