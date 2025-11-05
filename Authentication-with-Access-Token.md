@@ -41,6 +41,35 @@ Content-Type: application/x-www-form-urlencoded
 grant_type=client_credentials&scope=openid&client_assertion_type=urn:ietf:params:oauth:client-assertion-type:jwt-bearer&client_assertion={EncodedJWT}
 ```
 
+the EncodedJWT is the client signed JWT token:
+
+```
+{
+  "iss": "apikey-xxx",
+  "sub": "apikey-xxx",
+  "jti": "7cfda3b8-f61d-42df-8be0-b2fdc2723d92",
+  "aud": "https://intg.suva.ch/auth/realms/kundenportal",
+  "iat": 1762348787,
+  "exp": 1762349087
+}
+```
+
+with
+| key                 | value |
+|-------------------------|-----------------------|
+| iss               | ID of API-Key (provided by Suva) |
+| sub               | same as iss |
+| jti               | random UUID |
+| aud               | JWT audience - see below |
+| iat               | current epoch seconds |
+| exp               | current epoch seconds + 300 (lifetime) |
+
+aud for stage: https://intg.suva.ch/auth/realms/kundenportal
+aud for production: https://www.suva.ch/auth/realms/kundenportal
+
+The JWT is signed with the client secret using HS512 - see sample code: 
+https://github.com/suva-ch/risk-api-demo-python/blob/78b9ea1ad175520c1c0e464eb16e6a5facb88225/demoWithStubs.py#L62
+
 ## Response
 ```json
 {
