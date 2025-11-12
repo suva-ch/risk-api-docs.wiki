@@ -20,7 +20,7 @@ The following data model shows the data objects that are reported to Suva by the
 * The API model was built based on the ELM 5.4 specification. See [ELM Standard](https://www.swissdec.ch/elm) for further details.
 * The DTO names are in English and therefore correspond to the designations of the ELM specification.
 
-===> data model API.jpg
+![data model API](https://github.com/user-attachments/assets/92e1dd23-b9f0-45a4-b454-2db5f8861d45)
 
 ## Tariffing Context
 * The **occupation code** (German term: individueller Berufscode) is used by the temporary work agency to assign the insurance solutions to its staff, as well as to manage missions and claims. These occupations are defined in a granular manner according to the swiss occupational nomenclature CH-ISCO-19. It is a 10-digit code defined by Suva. This sixth level of the nomenclature CH-ISCO-19 is only available in the [Tariff classification API](https://github.com/suva-ch/risk-api-docs/wiki/Tariff-classification-API), not in _this_ Salary and Mission Reporting API. In the Salary and Mission Reporting API, only the **name** of the occupation code is reported as string (not as code). This name is defined by the temporary work agency (_occupationDescription_) or the respective mission contract (_contractualJobTitle_). 
@@ -35,7 +35,7 @@ The following data model shows the data objects that are reported to Suva by the
 > * technical name: _companyPartCode_
 > * example: G
 
-===> tariff context.jpg
+![tariff context](https://github.com/user-attachments/assets/cb05b0ca-ec89-4f8c-a0a5-c1e99df6ddc4)
 
 ## State Diagram: SalaryDeclaration Process
 The following state diagram illustrates the lifecycle of the SalaryDeclaration, tracing the process from initial creation through submission and final acceptance by Suva.
@@ -48,7 +48,7 @@ The report transitions through the following major statuses (see diagram below):
 * **accepted:** Suva has reviewed the SalaryDeclaration and formally accepted it. The report is free of errors (it may contain warnings).
 * **refused:** Suva has reviewed and rejected the SalaryDeclaration due to underlying errors. 
 
-===> state diagram.jpg
+![state diagram](https://github.com/user-attachments/assets/2e96a4a9-810b-4c92-a2b5-6dbda3fbd4d3)
 
 The statuses for completion are described in the complete API specification.
 
