@@ -8,6 +8,10 @@ These sections detail the most important business logic that governs the API’s
 
 Should you require further clarification regarding the concepts presented, please reach out to your contact person at Suva.
 
+## Important Links
+[OpenAPI contract](https://github.com/suva-ch/risk-api/blob/main/lohnmeldung-api.yaml)
+SwaggerUI (**TODO**)
+
 
 ## Overview Data Model
 The following data model shows the data objects that are reported to Suva by the temporary work agency. 
