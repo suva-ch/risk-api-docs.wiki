@@ -10,7 +10,7 @@ Should you require further clarification regarding the concepts presented, pleas
 
 
 ## Overview Data Model
-The following data model shows the technical objects that are reported to Suva by the temporary work agency. 
+The following data model shows the data objects that are reported to Suva by the temporary work agency. 
 * It is an overview, details are deliberately omitted. 
 * The relationships and cardinalities are represented in [Martin notation](https://de.wikipedia.org/wiki/Martin-Notation). 
 * The API model was built based on the ELM 5.4 specification. See [ELM Standard](https://www.swissdec.ch/elm) for further details.
