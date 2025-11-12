@@ -60,7 +60,7 @@ Rejected cases must be corrected in the agency's ERP system. The corrected Salar
 
 **1) New Declaration:**
 * An entirely new, complete SalaryDeclaration is generated and transmitted.
-* The system at Suva handles the archiving/deletion of the previous refused declaration.
+* The system at Suva handles the archiving/deletion of the previous refused declaration (if necessary).
 
 **2) Patching/Update (Reopen):**
 * The existing SalaryDeclaration is reverted to open using the reopen operation.
