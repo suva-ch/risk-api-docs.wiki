@@ -17,7 +17,7 @@ The following data model shows the technical objects that are reported to Suva b
 * The DTO names are in English and therefore correspond to the designations of the ELM specification. The German terms are given in brackets. 
 * Naming convention: DTO names start with an uppercase letter and compound words are written in [camelCase](https://en.wikipedia.org/wiki/Camel_case). Attribute names start with a lowercase letter and compound words are also written in camelCase.
 
-![alt](url)
+<<<data model API.jpg>>>
 
 ## Tariffing Context
 * The **occupation code** (German term: individueller Berufscode) is used by the temporary work agency to assign the insurance solutions to its staff, as well as to manage missions and claims. These occupations are defined in a granular manner according to CH-ISCO-19 (10-digit code defined by Suva). This sixth level of the occupational nomenclature CH-ISCO-19 is only available in the occupational code API, not in the SalaryDeclaration API. In the SalaryDeclaration API, only the **name** of the occupation code is reported as string (not as code). This name is defined by the temporary work agency (_occupationDescription_) or the respective mission contract (_contractualJobTitle_). 
@@ -31,3 +31,43 @@ The following data model shows the technical objects that are reported to Suva b
 * The **company part** (German term: Betriebsteil BT) represents a specific premium rate for occupational and non-occupational accident insurance (in German: BUV / NBUV). These premium rates are individual per temporary work agency and depend on the bonus-malus / experience classification rating system. 
 > * technical name: _companyPartCode_
 > * example: G
+
+<<<tariff context.jpg>>>
+
+## State Diagram: Salary Declaration Process
+
+The following state diagram illustrates the lifecycle of the Salary Declaration, tracing the process from initial creation through submission and final acceptance by Suva.
+
+The report transitions through the following major statuses (see diagram below):
+
+* **open:** In this initial state, the temporary work agency can create, modify, or delete any number of Data Transfer Objects (DTOs) related to the declaration.
+* **transmitted:** The temporary work agency sets this status to indicate to Suva that the SalaryDeclaration is complete and ready for review and validation.
+* **processing:** The declaration is currently being processed and validated by Suva's system. For full details, please refer to the complete API specification.
+* **accepted:** Suva has reviewed the SalaryDeclaration and formally accepted it. The report is free of errors (it may contain warnings).
+* **refused:** Suva has reviewed and rejected the SalaryDeclaration due to underlying errors. 
+
+<<<state diagram.jpg>>>
+
+The statuses for completion are described in the complete API specification.
+
+##Acceptance and Rejection of Reports
+
+When a SalaryDeclaration is submitted (transmitted), it immediately undergoes mandatory technical and domain validation. Large reports that require asynchronous processing will transition to the processing state.
+
+Validation determines the final status:
+* Refused: If one or more errors are detected, the declaration is rejected (refused). The full validation result, including details on affected cases, is returned to the temporary work agency for immediate correction.
+* Accepted: If no errors are present (warnings are permitted), Suva formally accepts the declaration (accepted). Warnings are returned and must be addressed in the next data submission.
+
+### Correction Workflow (Two Paths)
+
+Rejected cases must be corrected in the agency's ERP system. The corrected SalaryDeclaration can be resubmitted via two distinct methods:
+
+Patching/Update (Reopen):
+* The existing Salary Declaration is reverted to open using the reopen operation.
+* The specific cases (e.g., an individual employee record) are corrected and updated within the existing declaration.
+* The declaration is set back to transmitted.
+
+New Declaration
+* An entirely new, complete SalaryDeclaration is generated and transmitted.
+* The system at Suva handles the archiving/deletion of the previous refused declaration.
+* Regardless of the method, the corrected declaration returns to the transmitted status for a full re-validation cycle.
