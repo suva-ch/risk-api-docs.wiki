@@ -1,1 +1,18 @@
-## coming soon...
+## Overview Data Model
+The following data model shows the technical objects that are reported to Suva by the temporary work agency. 
+* It is an overview, details are deliberately omitted. 
+* The relationships and cardinalities are represented in [Martin notation](https://de.wikipedia.org/wiki/Martin-Notation). 
+* The API model was built based on the ELM 5.4 specification. See [ELM Standard](https://www.swissdec.ch/elm) for further details.
+* The DTO names are in English and therefore correspond to the designations of the ELM specification. The German terms are given in brackets. 
+* Naming convention: DTO names start with an uppercase letter and compound words are written in [camelCase](https://en.wikipedia.org/wiki/Camel_case). Attribute names start with a lowercase letter and compound words are also written in camelCase.
+
+## Tariffing Context
+* The **occupation code** (German term: individueller Berufscode) is used by the temporary work agency to assign the insurance solutions to its staff, as well as to manage missions and claims. These occupations are defined in a granular manner according to CH-ISCO-19 (10-digit code defined by Suva). This sixth level of the occupational nomenclature CH-ISCO-19 is only available in the occupational code API, not in the SalaryDeclaration API. In the SalaryDeclaration API, only the **name** of the occupation code is reported as string (not as code). This name is defined by the temporary work agency (_occupationDescription_) or the respective mission contract (_contractualJobTitle_). 
+** eechnical name:  _occupationDescription_ (as well as _occupationCode_ in the occupational code API)
+** example: allrounder, building construction
+* The **ISCO occupation type** (German term: ISCO-Berufsart) is the fifth level according to CH-ISCO-19 and comprises about 670 different occupations. Each ISCO occupation is assigned by Suva in one of the eight company parts and thus receives a specific premium rate. 
+** technical name: _iscoOccupationType_
+** example: 93130
+* The **company part** (German term: Betriebsteil BT) represents a specific premium rate for occupational and non-occupational accident insurance (in German: BUV / NBUV). These premium rates are individual per temporary work agency and depend on the bonus-malus / experience classification rating system. 
+** technical name: _companyPartCode_
+** example: G
