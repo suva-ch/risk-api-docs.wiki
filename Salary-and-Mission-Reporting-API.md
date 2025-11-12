@@ -1,3 +1,12 @@
+## Preface: Essential API Concepts
+
+This page serves as an essential overview of the Salary and Mission Reporting API. It focuses on the core concepts required for successful integration and provides a high-level understanding of the system's domain logic.
+
+**We strongly encourage you reading the following chapters carefully.**
+
+This section details the most important business logic that governs the API’s behavior. Understanding these fundamental concepts will support your team's development efforts and ensure correct implementation of the API. This document comprises key excerpts from the comprehensive API Specification, which is linked at the end of this page. Should you require further clarification regarding the concepts presented, please reach out to your contact person at Suva.
+
+
 ## Overview Data Model
 The following data model shows the technical objects that are reported to Suva by the temporary work agency. 
 * It is an overview, details are deliberately omitted. 
