@@ -58,7 +58,7 @@ Validation determines the final status:
 * Refused: If one or more errors are detected, the declaration is rejected (refused). The full validation result, including details on affected cases, is returned to the temporary work agency for immediate correction.
 * Accepted: If no errors are present (warnings are permitted), Suva formally accepts the declaration (accepted). Warnings are returned and must be addressed in the next data submission.
 
-### Correction Workflow
+## Correction Workflow
 
 Rejected cases must be corrected in the agency's ERP system. The corrected SalaryDeclaration can be resubmitted via two distinct options:
 
