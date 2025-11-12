@@ -10,7 +10,7 @@ Should you require further clarification regarding the concepts presented, pleas
 
 ## Important Links
 * [OpenAPI contract](https://github.com/suva-ch/risk-api/blob/main/lohnmeldung-api.yaml)
-* SwaggerUI (**TODO**)
+* [Swagger UI](https://suva-ch.github.io/risk-api-docs/ui/lohnmeldung-api.html)
 
 
 ## Overview Data Model
