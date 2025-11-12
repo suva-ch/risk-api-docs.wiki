@@ -33,8 +33,8 @@ The following data model shows the data objects that are reported to Suva by the
 
 ===> tariff context.jpg
 
-## State Diagram: Salary Declaration Process
-The following state diagram illustrates the lifecycle of the Salary Declaration, tracing the process from initial creation through submission and final acceptance by Suva.
+## State Diagram: SalaryDeclaration Process
+The following state diagram illustrates the lifecycle of the SalaryDeclaration, tracing the process from initial creation through submission and final acceptance by Suva.
 
 The report transitions through the following major statuses (see diagram below):
 
@@ -63,7 +63,7 @@ Rejected cases must be corrected in the agency's ERP system. The corrected Salar
 * The system at Suva handles the archiving/deletion of the previous refused declaration.
 
 **2) Patching/Update (Reopen):**
-* The existing Salary Declaration is reverted to open using the reopen operation.
+* The existing SalaryDeclaration is reverted to open using the reopen operation.
 * The specific cases (e.g., an individual employee record) are corrected and updated within the existing declaration.
 * The declaration is set back to transmitted.
 
