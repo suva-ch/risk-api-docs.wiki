@@ -4,7 +4,9 @@ This page serves as an essential overview of the Salary and Mission Reporting AP
 
 **We strongly encourage you reading the following chapters carefully.**
 
-This section details the most important business logic that governs the API’s behavior. Understanding these fundamental concepts will support your team's development efforts and ensure correct implementation of the API. This document comprises key excerpts from the comprehensive API Specification, which is linked at the end of this page. Should you require further clarification regarding the concepts presented, please reach out to your contact person at Suva.
+These sections detail the most important business logic that governs the API’s behavior. Understanding these fundamental concepts will support your team's development efforts and ensure correct implementation of the API. Further details can be found in the complete API specification, which is available at the end of this page in German, French, and English.
+
+Should you require further clarification regarding the concepts presented, please reach out to your contact person at Suva.
 
 
 ## Overview Data Model
@@ -14,6 +16,8 @@ The following data model shows the technical objects that are reported to Suva b
 * The API model was built based on the ELM 5.4 specification. See [ELM Standard](https://www.swissdec.ch/elm) for further details.
 * The DTO names are in English and therefore correspond to the designations of the ELM specification. The German terms are given in brackets. 
 * Naming convention: DTO names start with an uppercase letter and compound words are written in [camelCase](https://en.wikipedia.org/wiki/Camel_case). Attribute names start with a lowercase letter and compound words are also written in camelCase.
+
+![alt](url)
 
 ## Tariffing Context
 * The **occupation code** (German term: individueller Berufscode) is used by the temporary work agency to assign the insurance solutions to its staff, as well as to manage missions and claims. These occupations are defined in a granular manner according to CH-ISCO-19 (10-digit code defined by Suva). This sixth level of the occupational nomenclature CH-ISCO-19 is only available in the occupational code API, not in the SalaryDeclaration API. In the SalaryDeclaration API, only the **name** of the occupation code is reported as string (not as code). This name is defined by the temporary work agency (_occupationDescription_) or the respective mission contract (_contractualJobTitle_). 
