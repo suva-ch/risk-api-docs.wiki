@@ -52,8 +52,8 @@ The statuses for completion are described in the complete API specification.
 When a SalaryDeclaration is submitted (transmitted), it immediately undergoes mandatory technical and domain validation. Large reports that require asynchronous processing will transition to the processing state.
 
 Validation determines the final status:
-* Refused: If one or more errors are detected, the declaration is rejected (refused). The full validation result, including details on affected cases, is returned to the temporary work agency for immediate correction.
-* Accepted: If no errors are present (warnings are permitted), Suva formally accepts the declaration (accepted). Warnings are returned and must be addressed in the next data submission.
+* refused: If one or more errors are detected, the declaration is refused. The full validation result, including details on affected cases, is returned  to the temporary work agency in the Messages DTO.
+* accepted: If no errors are present (warnings are permitted), Suva formally accepts the declaration. Warnings are returned and shall be addressed in the next regular reporting.
 
 ## Correction Workflow
 Rejected cases must be corrected in the agency's ERP system. The corrected SalaryDeclaration can be resubmitted via two distinct options:
