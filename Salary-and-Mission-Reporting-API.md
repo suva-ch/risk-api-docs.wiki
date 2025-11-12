@@ -17,7 +17,7 @@ The following data model shows the technical objects that are reported to Suva b
 * The DTO names are in English and therefore correspond to the designations of the ELM specification. The German terms are given in brackets. 
 * Naming convention: DTO names start with an uppercase letter and compound words are written in [camelCase](https://en.wikipedia.org/wiki/Camel_case). Attribute names start with a lowercase letter and compound words are also written in camelCase.
 
-<<<data model API.jpg>>>
+===> data model API.jpg
 
 ## Tariffing Context
 * The **occupation code** (German term: individueller Berufscode) is used by the temporary work agency to assign the insurance solutions to its staff, as well as to manage missions and claims. These occupations are defined in a granular manner according to CH-ISCO-19 (10-digit code defined by Suva). This sixth level of the occupational nomenclature CH-ISCO-19 is only available in the occupational code API, not in the SalaryDeclaration API. In the SalaryDeclaration API, only the **name** of the occupation code is reported as string (not as code). This name is defined by the temporary work agency (_occupationDescription_) or the respective mission contract (_contractualJobTitle_). 
