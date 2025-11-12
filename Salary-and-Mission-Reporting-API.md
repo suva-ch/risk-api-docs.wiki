@@ -14,8 +14,7 @@ The following data model shows the data objects that are reported to Suva by the
 * It is an overview, details are deliberately omitted. 
 * The relationships and cardinalities are represented in [Martin notation](https://de.wikipedia.org/wiki/Martin-Notation). 
 * The API model was built based on the ELM 5.4 specification. See [ELM Standard](https://www.swissdec.ch/elm) for further details.
-* The DTO names are in English and therefore correspond to the designations of the ELM specification. The German terms are given in brackets. 
-* Naming convention: DTO names start with an uppercase letter and compound words are written in [camelCase](https://en.wikipedia.org/wiki/Camel_case). Attribute names start with a lowercase letter and compound words are also written in camelCase.
+* The DTO names are in English and therefore correspond to the designations of the ELM specification.
 
 ===> data model API.jpg
 
