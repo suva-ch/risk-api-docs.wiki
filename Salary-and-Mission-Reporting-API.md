@@ -11,8 +11,8 @@ The following data model shows the technical objects that are reported to Suva b
 > * technical name:  _occupationDescription_ (as well as _occupationCode_ in the occupational code API)
 > * example: allrounder, building construction
 * The **ISCO occupation type** (German term: ISCO-Berufsart) is the fifth level according to CH-ISCO-19 and comprises about 670 different occupations. Each ISCO occupation is assigned by Suva in one of the eight company parts and thus receives a specific premium rate. 
-* technical name: _iscoOccupationType_
+> * technical name: _iscoOccupationType_
 > * example: 93130
-> * The **company part** (German term: Betriebsteil BT) represents a specific premium rate for occupational and non-occupational accident insurance (in German: BUV / NBUV). These premium rates are individual per temporary work agency and depend on the bonus-malus / experience classification rating system. 
+* The **company part** (German term: Betriebsteil BT) represents a specific premium rate for occupational and non-occupational accident insurance (in German: BUV / NBUV). These premium rates are individual per temporary work agency and depend on the bonus-malus / experience classification rating system. 
 > * technical name: _companyPartCode_
 > * example: G
