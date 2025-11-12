@@ -32,7 +32,7 @@ The following data model shows the technical objects that are reported to Suva b
 > * technical name: _companyPartCode_
 > * example: G
 
-<<<tariff context.jpg>>>
+===> tariff context.jpg
 
 ## State Diagram: Salary Declaration Process
 
@@ -46,7 +46,7 @@ The report transitions through the following major statuses (see diagram below):
 * **accepted:** Suva has reviewed the SalaryDeclaration and formally accepted it. The report is free of errors (it may contain warnings).
 * **refused:** Suva has reviewed and rejected the SalaryDeclaration due to underlying errors. 
 
-<<<state diagram.jpg>>>
+===> state diagram.jpg
 
 The statuses for completion are described in the complete API specification.
 
@@ -58,16 +58,17 @@ Validation determines the final status:
 * Refused: If one or more errors are detected, the declaration is rejected (refused). The full validation result, including details on affected cases, is returned to the temporary work agency for immediate correction.
 * Accepted: If no errors are present (warnings are permitted), Suva formally accepts the declaration (accepted). Warnings are returned and must be addressed in the next data submission.
 
-### Correction Workflow (Two Paths)
+### Correction Workflow
 
-Rejected cases must be corrected in the agency's ERP system. The corrected SalaryDeclaration can be resubmitted via two distinct methods:
+Rejected cases must be corrected in the agency's ERP system. The corrected SalaryDeclaration can be resubmitted via two distinct options:
 
-Patching/Update (Reopen):
+**1) New Declaration:**
+* An entirely new, complete SalaryDeclaration is generated and transmitted.
+* The system at Suva handles the archiving/deletion of the previous refused declaration.
+
+**2) Patching/Update (Reopen):**
 * The existing Salary Declaration is reverted to open using the reopen operation.
 * The specific cases (e.g., an individual employee record) are corrected and updated within the existing declaration.
 * The declaration is set back to transmitted.
 
-New Declaration
-* An entirely new, complete SalaryDeclaration is generated and transmitted.
-* The system at Suva handles the archiving/deletion of the previous refused declaration.
-* Regardless of the method, the corrected declaration returns to the transmitted status for a full re-validation cycle.
+Regardless of the chosen method, the corrected declaration returns to the transmitted status for a full re-validation cycle.
