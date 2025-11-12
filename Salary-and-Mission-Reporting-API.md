@@ -34,7 +34,6 @@ The following data model shows the data objects that are reported to Suva by the
 ===> tariff context.jpg
 
 ## State Diagram: Salary Declaration Process
-
 The following state diagram illustrates the lifecycle of the Salary Declaration, tracing the process from initial creation through submission and final acceptance by Suva.
 
 The report transitions through the following major statuses (see diagram below):
@@ -49,8 +48,7 @@ The report transitions through the following major statuses (see diagram below):
 
 The statuses for completion are described in the complete API specification.
 
-##Acceptance and Rejection of Reports
-
+## Acceptance and Rejection of Reports
 When a SalaryDeclaration is submitted (transmitted), it immediately undergoes mandatory technical and domain validation. Large reports that require asynchronous processing will transition to the processing state.
 
 Validation determines the final status:
@@ -58,7 +56,6 @@ Validation determines the final status:
 * Accepted: If no errors are present (warnings are permitted), Suva formally accepts the declaration (accepted). Warnings are returned and must be addressed in the next data submission.
 
 ## Correction Workflow
-
 Rejected cases must be corrected in the agency's ERP system. The corrected SalaryDeclaration can be resubmitted via two distinct options:
 
 **1) New Declaration:**
