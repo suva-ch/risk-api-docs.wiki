@@ -2,7 +2,7 @@
 
 This page serves as an essential overview of the Salary and Mission Reporting API. It focuses on the core concepts required for successful integration and provides a high-level understanding of the system's domain logic.
 
-**We strongly encourage you reading the following chapters carefully.**
+**We encourage you reading the following chapters carefully.**
 
 These sections detail the most important business logic that governs the API’s behavior. Understanding these fundamental concepts will support your development efforts and ensure correct implementation. Further details can be found in the complete API specification, which is available at the end of this page in German, French, and English.
 
