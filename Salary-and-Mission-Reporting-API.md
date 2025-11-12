@@ -20,7 +20,7 @@ The following data model shows the data objects that are reported to Suva by the
 
 ## Tariffing Context
 * The **occupation code** (German term: individueller Berufscode) is used by the temporary work agency to assign the insurance solutions to its staff, as well as to manage missions and claims. These occupations are defined in a granular manner according to CH-ISCO-19 (10-digit code defined by Suva). This sixth level code of the occupational nomenclature CH-ISCO-19 is only available in the [Tariff classification API](https://github.com/suva-ch/risk-api-docs/wiki/Tariff-classification-API), not in _this_ Salary and Mission Reporting API. In the Salary and Mission Reporting API, only the **name** of the occupation code is reported as string (not as code). This name is defined by the temporary work agency (_occupationDescription_) or the respective mission contract (_contractualJobTitle_). 
-> * technical name:  _occupationDescription_ (as well as _occupationCode_ in the occupational code API)
+> * technical name:  _occupationDescription_ (as well as _occupationCode_ in the Tariff classification API)
 > * example: allrounder, building construction
 
 * The **ISCO occupation type** (German term: ISCO-Berufsart) is the fifth level according to CH-ISCO-19 and comprises about 670 different occupations. Each ISCO occupation is assigned by Suva in one of the eight company parts and thus receives a specific premium rate. 
