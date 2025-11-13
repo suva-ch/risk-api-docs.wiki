@@ -6,7 +6,7 @@ This page serves as an essential overview of the Salary and Mission Reporting AP
 
 These sections detail the most important business logic that governs the API’s behavior. Understanding these fundamental concepts will support your development efforts and ensure correct implementation. Further details can be found in the complete API specification, which is available at the end of this page in German, French, and English.
 
-Should you require further clarification regarding the concepts presented, please reach out to your contact person at Suva.
+Should you require further clarification regarding these concepts, please reach out to your contact person at Suva.
 
 ## Important Links
 * [OpenAPI contract](https://github.com/suva-ch/risk-api/blob/main/lohnmeldung-api.yaml)
