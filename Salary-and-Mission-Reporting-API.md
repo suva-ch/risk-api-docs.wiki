@@ -4,7 +4,7 @@ This page serves as an essential overview of the Salary and Mission Reporting AP
 
 **We encourage you reading the following chapters carefully.**
 
-These sections detail the most important business logic that governs the API’s behavior. Understanding these concepts will support your development efforts and ensure correct implementation. Further details can be found in the complete API specification, which is available at the end of this page, provided in German, English, and French.
+These sections detail the most important business logic that governs the API’s behavior. Understanding these concepts will support your development efforts and ensure correct implementation. Further details can be found in the complete API specification, which is available at [the end of this page](https://github.com/suva-ch/risk-api-docs/wiki/Salary-and-Mission-Reporting-API#api-specification---documents-and-definitions), provided in German, English, and French.
 
 Should you require further clarification regarding these concepts, please reach out to your contact person at Suva.
 
@@ -78,7 +78,7 @@ Regardless of the chosen method, the corrected declaration returns to the transm
 
 The following documents are provided in German, English, and French. The German version is the original document, and the translations were performed with machine assistance. In case of doubt, the German version's definition shall prevail.
 
-###main document
+### main document
 * German: [Spezifikation Lohn- und Einsatzmeldung API v1.3.pdf](https://github.com/user-attachments/files/23521502/Spezifikation.Lohn-.und.Einsatzmeldung.API.v1.3.pdf)
 * English: [Specification Salary and Mission Reporting API v1.3.pdf](https://github.com/user-attachments/files/23521612/Specification.Salary.and.Mission.Reporting.API.v1.3.pdf)
 * French: [Spécification de la déclaration des salaires et des engagements API v1.3.pdf](https://github.com/user-attachments/files/23521618/Specification.de.la.declaration.des.salaires.et.des.engagements.API.v1.3.pdf)
