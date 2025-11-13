@@ -37,7 +37,7 @@ The following data model shows the data objects that are reported to Suva by the
 
 ![tariff context](https://github.com/user-attachments/assets/cb05b0ca-ec89-4f8c-a0a5-c1e99df6ddc4)
 
-## State Diagram: SalaryDeclaration Process
+## State Diagram: Declaration Workflow
 The following state diagram illustrates the lifecycle of the SalaryDeclaration, tracing the process from initial creation through submission and final acceptance by Suva.
 
 The report transitions through the following major statuses (see diagram below):
