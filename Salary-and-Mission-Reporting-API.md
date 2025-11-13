@@ -79,14 +79,16 @@ Regardless of the chosen method, the corrected declaration returns to the transm
 The following documents are provided in German, English, and French. The German version is the original document, and the translations were performed with machine assistance. In case of doubt, the German version's definition shall prevail.
 
 ### Main Document
-* German: [Spezifikation Lohn- und Einsatzmeldung API v1.3.pdf](https://github.com/user-attachments/files/23521502/Spezifikation.Lohn-.und.Einsatzmeldung.API.v1.3.pdf)
-* English: [Specification Salary and Mission Reporting API v1.3.pdf](https://github.com/user-attachments/files/23521612/Specification.Salary.and.Mission.Reporting.API.v1.3.pdf)
-* French: [Spécification de la déclaration des salaires et des engagements API v1.3.pdf](https://github.com/user-attachments/files/23521618/Specification.de.la.declaration.des.salaires.et.des.engagements.API.v1.3.pdf)
+* German: [Spezifikation_Lohn-_und_Einsatzmeldung_API_v1.3.pdf](https://github.com/user-attachments/files/23529056/Spezifikation_Lohn-_und_Einsatzmeldung_API_v1.3.pdf)
+* English: [Specification_Salary_and_Mission_Reporting_API_v1.3.pdf](https://github.com/user-attachments/files/23529062/Specification_Salary_and_Mission_Reporting_API_v1.3.pdf)
+* French: [Spécification_de_la_déclaration_des_salaires_et_des_engagements_API_v1.3.pdf](https://github.com/user-attachments/files/23529071/Specification_de_la_declaration_des_salaires_et_des_engagements_API_v1.3.pdf)
+
 
 ### List of Validations
 * German: 
 * English: 
 * French: 
+
 
 ### Maximum Salary Applicability and Distribution
 These Excel calculation files support the topic of maximum UVG salary determination, as detailed in Chapter 4 of the main specification.
