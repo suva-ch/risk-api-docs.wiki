@@ -91,8 +91,7 @@ The following documents are provided in German, English, and French. The German 
 ### Maximum Salary Applicability and Distribution
 These Excel calculation files support the topic of maximum UVG salary determination, as detailed in Chapter 4 of the main specification.
 * German: [Höchstlohn Verteilung Beispiele v1.3.xlsx](https://github.com/user-attachments/files/23528377/Hochstlohn.Verteilung.Beispiele.v1.3.xlsx) & [Höchstlohn Anwendbarkeit](https://github.com/user-attachments/files/23528382/Hochstlohn.Anwendbarkeit.v1.3.xlsx)
-* English: [Maximum Salary Applicability v1.3.xlsx](https://github.com/user-attachments/files/23528438/Maximum.Salary.Applicability.v1.3.xlsx)
-v1.3.xlsx] & [Maximum Salary Distribution Examples v1.3.xlsx](https://github.com/user-attachments/files/23528442/Maximum.Salary.Distribution.Examples.v1.3.xlsx)
+* English: [Maximum Salary Applicability v1.3.xlsx](https://github.com/user-attachments/files/23528438/Maximum.Salary.Applicability.v1.3.xlsx) & [Maximum Salary Distribution Examples v1.3.xlsx](https://github.com/user-attachments/files/23528442/Maximum.Salary.Distribution.Examples.v1.3.xlsx)
 * French: [Salaire maximal applicabilité v1.3.xlsx](https://github.com/user-attachments/files/23528449/Salaire.maximal.applicabilite.v1.3.xlsx) & 
 [Salaire maximum exemples de répartition v1.3.xlsx](https://github.com/user-attachments/files/23528453/Salaire.maximum.exemples.de.repartition.v1.3.xlsx)
 
