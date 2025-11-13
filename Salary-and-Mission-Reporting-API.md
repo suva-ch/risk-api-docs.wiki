@@ -84,3 +84,12 @@ The following documents are provided in German, English, and French. The German 
 * French: [Spécification de la déclaration des salaires et des engagements API v1.3.pdf](https://github.com/user-attachments/files/23521618/Specification.de.la.declaration.des.salaires.et.des.engagements.API.v1.3.pdf)
 
 ### List of Validations
+* German: [LEM API - Eingangsprüfungen v1.3.pdf](https://github.com/user-attachments/files/23528384/LEM.API.-.Eingangsprufungen.v1.3.pdf)
+* English:
+* French:
+
+### Maximum Salary Applicability and Distribution
+These Excel calculation files support the topic of maximum UVG salary determination, as detailed in Chapter 4 of the main specification.
+* German: [Höchstlohn Verteilung Beispiele v1.3.xlsx](https://github.com/user-attachments/files/23528377/Hochstlohn.Verteilung.Beispiele.v1.3.xlsx) & [Höchstlohn Anwendbarkeit v1.3.xlsx](https://github.com/user-attachments/files/23528382/Hochstlohn.Anwendbarkeit.v1.3.xlsx)
+* English:
+* French:
