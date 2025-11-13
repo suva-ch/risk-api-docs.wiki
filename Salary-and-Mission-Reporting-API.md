@@ -84,14 +84,14 @@ The following documents are provided in German, English, and French. The German 
 * French: [Spécification de la déclaration des salaires et des engagements API v1.3.pdf](https://github.com/user-attachments/files/23521618/Specification.de.la.declaration.des.salaires.et.des.engagements.API.v1.3.pdf)
 
 ### List of Validations
-* German: [LEM API - Eingangsprüfungen v1.3.pdf](https://github.com/user-attachments/files/23528384/LEM.API.-.Eingangsprufungen.v1.3.pdf)
-* English: [LEM API - List of Validations v1.3.pdf](https://github.com/user-attachments/files/23528462/LEM.API.-.List.of.Validations.v1.3.pdf)
-* French: [LEM API - Liste des validations v1.3.pdf](https://github.com/user-attachments/files/23528471/LEM.API.-.Liste.des.validations.v1.3.pdf)
+* German: [LEM-API_Eingangsprüfungen_v1.3.pdf](https://github.com/user-attachments/files/23528728/LEM-API_Eingangsprufungen_v1.3.pdf)
+* English: [LEM-API_List_of_Validations_v1.3.pdf](https://github.com/user-attachments/files/23528757/LEM-API_List_of_Validations_v1.3.pdf)
+* French: [LEM-API_Liste_des_validations_v1.3.pdf](https://github.com/user-attachments/files/23528784/LEM-API_Liste_des_validations_v1.3.pdf)
 
 ### Maximum Salary Applicability and Distribution
 These Excel calculation files support the topic of maximum UVG salary determination, as detailed in Chapter 4 of the main specification.
-* German: [Höchstlohn Verteilung Beispiele v1.3.xlsx](https://github.com/user-attachments/files/23528377/Hochstlohn.Verteilung.Beispiele.v1.3.xlsx) & [Höchstlohn Anwendbarkeit](https://github.com/user-attachments/files/23528382/Hochstlohn.Anwendbarkeit.v1.3.xlsx)
-* English: [Maximum Salary Applicability v1.3.xlsx](https://github.com/user-attachments/files/23528438/Maximum.Salary.Applicability.v1.3.xlsx) & [Maximum Salary Distribution Examples v1.3.xlsx](https://github.com/user-attachments/files/23528442/Maximum.Salary.Distribution.Examples.v1.3.xlsx)
-* French: [Salaire maximal applicabilité v1.3.xlsx](https://github.com/user-attachments/files/23528449/Salaire.maximal.applicabilite.v1.3.xlsx) & 
-[Salaire maximum exemples de répartition v1.3.xlsx](https://github.com/user-attachments/files/23528453/Salaire.maximum.exemples.de.repartition.v1.3.xlsx)
-
+* German: [Höchstlohn_Anwendbarkeit_v1.3.xlsx](https://github.com/user-attachments/files/23528737/Hochstlohn_Anwendbarkeit_v1.3.xlsx) & [Höchstlohn_Verteilung_Beispiele_v1.3.xlsx](https://github.com/user-attachments/files/23528740/Hochstlohn_Verteilung_Beispiele_v1.3.xlsx)
+* English: [Maximum_Salary_Applicability_v1.3.xlsx](https://github.com/user-attachments/files/23528769/Maximum_Salary_Applicability_v1.3.xlsx) & 
+[Maximum_Salary_Distribution_Examples_v1.3.xlsx](https://github.com/user-attachments/files/23528772/Maximum_Salary_Distribution_Examples_v1.3.xlsx)
+* French: [Salaire_maximal_applicabilité_v1.3.xlsx](https://github.com/user-attachments/files/23528788/Salaire_maximal_applicabilite_v1.3.xlsx) & 
+[Salaire_maximum_exemples_de_répartition_v1.3.xlsx](https://github.com/user-attachments/files/23528791/Salaire_maximum_exemples_de_repartition_v1.3.xlsx)
