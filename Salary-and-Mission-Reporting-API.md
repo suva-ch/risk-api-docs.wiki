@@ -78,8 +78,9 @@ Regardless of the chosen method, the corrected declaration returns to the transm
 
 The following documents are provided in German, English, and French. The German version is the original document, and the translations were performed with machine assistance. In case of doubt, the German version's definition shall prevail.
 
-### main document
+### Main Document
 * German: [Spezifikation Lohn- und Einsatzmeldung API v1.3.pdf](https://github.com/user-attachments/files/23521502/Spezifikation.Lohn-.und.Einsatzmeldung.API.v1.3.pdf)
 * English: [Specification Salary and Mission Reporting API v1.3.pdf](https://github.com/user-attachments/files/23521612/Specification.Salary.and.Mission.Reporting.API.v1.3.pdf)
 * French: [Spécification de la déclaration des salaires et des engagements API v1.3.pdf](https://github.com/user-attachments/files/23521618/Specification.de.la.declaration.des.salaires.et.des.engagements.API.v1.3.pdf)
 
+### List of Validations
