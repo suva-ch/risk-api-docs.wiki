@@ -1,4 +1,4 @@
-## Preface: Essential API Concepts
+## Preface
 
 This page serves as an essential overview of the Salary and Mission Reporting API. It focuses on the core concepts required for successful integration and provides a high-level understanding of the system's domain logic.
 
