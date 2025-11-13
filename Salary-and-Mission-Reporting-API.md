@@ -11,8 +11,8 @@ Should you require further clarification regarding these concepts, please reach 
 ## Important Links
 * [OpenAPI contract](https://github.com/suva-ch/risk-api/blob/main/lohnmeldung-api.yaml)
 * [Swagger UI](https://suva-ch.github.io/risk-api-docs/ui/lohnmeldung-api.html)
-* [Stability of the Interfaces](https://github.com/suva-ch/risk-api-docs/wiki/Tariff-classification-API#stability-of-the-interfaces) _ - identical to the Tariff classification API_
-* [Confidentiality and Integrity](https://github.com/suva-ch/risk-api-docs/wiki/Tariff-classification-API#confidentiality-and-integrity) _ - identical to the Tariff classification API_
+* [Stability of the Interfaces](https://github.com/suva-ch/risk-api-docs/wiki/Tariff-classification-API#stability-of-the-interfaces) _- identical to the Tariff classification API_
+* [Confidentiality and Integrity](https://github.com/suva-ch/risk-api-docs/wiki/Tariff-classification-API#confidentiality-and-integrity) _- identical to the Tariff classification API_
 
 ## Overview Data Model
 The following data model shows the data objects that are reported to Suva by the temporary work agency. 
