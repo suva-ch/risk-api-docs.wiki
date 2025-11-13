@@ -75,7 +75,6 @@ Rejected cases must be corrected in the agency's ERP system. The corrected Salar
 Regardless of the chosen method, the corrected declaration returns to the transmitted status for a full re-validation cycle.
 
 ## API Specification - documents and definitions
-
 The following documents are provided in German, English, and French. The German version is the original document, and the translations were performed with machine assistance. In case of doubt, the German version's definition shall prevail.
 
 ### Main Document
@@ -83,12 +82,10 @@ The following documents are provided in German, English, and French. The German 
 * English: [Specification_Salary_and_Mission_Reporting_API_v1.3.pdf](https://github.com/user-attachments/files/23529062/Specification_Salary_and_Mission_Reporting_API_v1.3.pdf)
 * French: [Spécification_de_la_déclaration_des_salaires_et_des_engagements_API_v1.3.pdf](https://github.com/user-attachments/files/23529071/Specification_de_la_declaration_des_salaires_et_des_engagements_API_v1.3.pdf)
 
-
 ### List of Validations
-* German: 
-* English: 
-* French: 
-
+* German: [LEM-API_Eingangsprüfungen_v1.3.pdf](https://github.com/user-attachments/files/23530206/LEM-API_Eingangsprufungen_v1.3.pdf)
+* English: [LEM-API_List_of_Validations_v1.3.pdf](https://github.com/user-attachments/files/23530213/LEM-API_List_of_Validations_v1.3.pdf)
+* French: [LEM-API_Liste_des_validations_v1.3.pdf](https://github.com/user-attachments/files/23530223/LEM-API_Liste_des_validations_v1.3.pdf)
 
 ### Maximum Salary Applicability and Distribution
 These Excel calculation files support the topic of maximum UVG salary determination, as detailed in Chapter 4 of the main specification.
