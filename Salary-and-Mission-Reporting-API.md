@@ -38,6 +38,23 @@ The following data model shows the data objects that are reported to Suva by the
 
 ![tariff context](https://github.com/user-attachments/assets/cb05b0ca-ec89-4f8c-a0a5-c1e99df6ddc4)
 
+## Message Paradigm
+The core principle of our data exchange is **full cumulative reporting**. Periodic declarations throughout the year (typically monthly) must always declare the accumulated data for the entire year to date.
+
+key mechanism:
+* initial report (e.g., January): Declares Salary and Mission data for January.
+* subsequent Reports (e.g., February): Declares Salary and Mission data for January and February combined.
+* continuous replacement: Every submission in subsequent months must contain all previous months' cases in their entirety.
+
+### handling corrections
+This cumulative approach simplifies correction handling: Corrections made to previous months' payroll runs (e.g., a change in January's data detected in March) are automatically included and transmitted with the current month's full cumulative report. Suva processes these corrections by replacing the entire dataset for the period, ensuring all updates are captured simultaneously.
+
+### year-end corrections
+Once the *_annual definitive_* SalaryDeclaration is accepted, any further necessary changes must be submitted via message type *_annual replacement_*. This must also be a complete, full-year declaration, including all corrections.
+
+![message paradigm](https://github.com/user-attachments/assets/d2ba586c-95c7-4158-b5cf-0294f7123965)
+
+
 ## State Diagram: Declaration Workflow
 The following state diagram illustrates the lifecycle of the SalaryDeclaration, tracing the process from initial creation through submission and final acceptance by Suva.
 
