@@ -4,7 +4,7 @@ This page serves as an essential overview of the Salary and Mission Reporting AP
 
 **We encourage you reading the following chapters carefully.**
 
-These sections detail the most important business logic that governs the API’s behavior. Understanding these concepts will support your development efforts and ensure correct implementation. Further details can be found in the complete API specification, which is available at [the end of this page](https://github.com/suva-ch/risk-api-docs/wiki/Salary-and-Mission-Reporting-API#api-specification---documents-and-definitions), provided in German, English, and French.
+These sections detail the most important business logic that defines the API’s behavior. Understanding these concepts will support your development and ensure correct implementation. Further details can be found in the complete API specification, which is available at the [end of this page](https://github.com/suva-ch/risk-api-docs/wiki/Salary-and-Mission-Reporting-API#api-specification---documents-and-definitions), provided in German, English, and French.
 
 Should you require further clarification regarding these concepts, please reach out to your contact person at Suva.
 
