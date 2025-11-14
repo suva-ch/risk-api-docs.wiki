@@ -24,11 +24,11 @@ The following data model shows the data objects that are reported to Suva by the
 ![data model API](https://github.com/user-attachments/assets/92e1dd23-b9f0-45a4-b454-2db5f8861d45)
 
 ## Tariffing Context
-* The **occupation code** (German term: individueller Berufscode) is used by the temporary work agency to assign the insurance solutions to its staff, as well as to manage missions and claims. These occupations are defined in a granular manner according to the swiss occupational nomenclature CH-ISCO-19. It is a 10-digit code defined by Suva. This sixth level of the nomenclature CH-ISCO-19 is only available in the [Tariff classification API](https://github.com/suva-ch/risk-api-docs/wiki/Tariff-classification-API), not in _this_ Salary and Mission Reporting API. In the Salary and Mission Reporting API, only the **name** of the occupation code is reported as string (not as code). This name is defined by the temporary work agency (_occupationDescription_) or the respective mission contract (_contractualJobTitle_). 
+* The **occupation code** (German term: individueller Berufscode) is used by the temporary work agency to assign the insurance solutions to its staff, as well as to manage missions and claims. These occupations are defined in a granular manner according to the Swiss Standard Classification of Occupation CH-ISCO-19. It is a 10-digit code defined by Suva. This sixth level of CH-ISCO-19 is only available in the [Tariff classification API](https://github.com/suva-ch/risk-api-docs/wiki/Tariff-classification-API), not in _this_ Salary and Mission Reporting API. In the Salary and Mission Reporting API, only the description of the occupation code is reported as string (not as code). This description is defined by the temporary work agency (_occupationDescription_) or the respective mission contract (_contractualJobTitle_). 
 > * technical name:  _occupationDescription_ (as well as _occupationCode_ in the Tariff classification API)
 > * example: allrounder, building construction
 
-* The **ISCO occupation type** (German term: ISCO-Berufsart) is the fifth level according to CH-ISCO-19 and comprises about 670 different occupations. Each ISCO occupation is assigned by Suva in one of the eight company parts and thus receives a specific premium rate. 
+* The **ISCO occupation type** (German term: ISCO-Berufsart) is the fifth level according to CH-ISCO-19 and comprises about 670 different occupations. Each ISCO occupation type is assigned by Suva to one of the eight company parts and thus receives a specific premium rate. 
 > * technical name: _iscoOccupationType_
 > * example: 93130
 
@@ -43,8 +43,8 @@ The core principle of our data exchange is **full cumulative reporting**. Period
 
 key mechanism:
 * initial report (e.g., January): Declares Salary and Mission data for January.
-* subsequent Reports (e.g., February): Declares Salary and Mission data for January and February combined.
-* continuous replacement: Every submission in subsequent months must contain all previous months' cases in their entirety.
+* subsequent reports (e.g., February): Declares Salary and Mission data for January and February combined.
+* continuous replacement: Every declaration in subsequent months must contain all previous months' cases in their entirety.
 
 ### handling corrections
 This cumulative approach simplifies correction handling: Corrections made to previous months' payroll runs (e.g., a change in January's data detected in March) are automatically included and transmitted with the current month's full cumulative report. Suva processes these corrections by replacing the entire dataset for the period, ensuring all updates are captured simultaneously.
@@ -71,7 +71,7 @@ The report transitions through the following major statuses (see diagram below):
 The statuses for completion are described in the complete API specification.
 
 ## Acceptance and Rejection of Reports
-When a SalaryDeclaration is submitted (transmitted), it immediately undergoes mandatory technical and domain validation. Large reports that require asynchronous processing will transition to the processing state.
+When a SalaryDeclaration is set to transmitted, it immediately undergoes mandatory technical and domain validation. Large reports that require asynchronous processing will transition to the processing state.
 
 Validation determines the final status:
 * refused: If one or more errors are detected, the declaration is refused. The full validation result, including details on affected cases, is returned  to the temporary work agency in the Messages DTO.
