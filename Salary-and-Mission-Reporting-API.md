@@ -47,10 +47,12 @@ The core principle of our data exchange is **full cumulative reporting**. Period
 * continuous replacement: Every declaration in subsequent months must contain all previous months' cases in their entirety.
 
 **handling corrections**
+
 This cumulative approach simplifies correction handling: Corrections made to previous months' payroll runs (e.g., a change in January's data detected in March) are automatically included and transmitted with the current month's full cumulative report. Suva processes these corrections by replacing the entire dataset for the period, ensuring all updates are captured simultaneously.
 
 **year-end corrections**
-Once the *_annual definitive_* SalaryDeclaration is accepted, any further necessary changes must be submitted via message type *_annual replacement_*. This must also be a complete, full-year declaration, including all corrections.
+
+Once the **_annual definitive_** SalaryDeclaration is accepted, any further necessary changes must be submitted via message type **_annual replacement_**. This must also be a complete, full-year declaration, including all corrections.
 
 ![message paradigm](https://github.com/user-attachments/assets/d2ba586c-95c7-4158-b5cf-0294f7123965)
 
