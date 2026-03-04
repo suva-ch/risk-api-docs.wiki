@@ -19,7 +19,14 @@ Content-Type: application/x-www-form-urlencoded
 
 grant_type=client_credentials&scope=openid&client_id={ClientID}&client_secret={ClientSecret}
 ```
-
+Expected key/value pairs:  
+```
+grant_type=client_credentials
+scope=openid
+client_id={ClientID}
+client_secret={ClientSecret}
+```
+  
 ## Response
 ```json
 {
@@ -41,7 +48,15 @@ Content-Type: application/x-www-form-urlencoded
 grant_type=client_credentials&scope=openid&client_assertion_type=urn:ietf:params:oauth:client-assertion-type:jwt-bearer&client_assertion={EncodedJWT}
 ```
 
-the EncodedJWT is the client signed JWT token:
+Expected key/value pairs:  
+```
+grant_type=client_credentials
+scope=openid
+client_assertion_type=urn:ietf:params:oauth:client-assertion-type:jwt-bearer
+client_assertion={EncodedJWT}
+```
+  
+The EncodedJWT is the client signed JWT token:
 
 ```
 {
